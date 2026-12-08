@@ -1,5 +1,32 @@
 # Changelog
 
+## [3.7.0](https://github.com/raphdespeed/nexotv/compare/v3.6.0...v3.7.0) (2026-12-08)
+
+
+### Features
+
+* a curation profile can give one logo to every channel of a provider group ([#88](https://github.com/raphdespeed/nexotv/issues/88)) ([e9805ec](https://github.com/raphdespeed/nexotv/commit/e9805ec204608821780fd5f47a43e707350fb9c5))
+* an Xtream list can hand out MPEG-TS links instead of HLS ([#83](https://github.com/raphdespeed/nexotv/issues/83)) ([f35a3b5](https://github.com/raphdespeed/nexotv/commit/f35a3b53e6c7847b23eaf30ca85d2b1fc882a1f3))
+* channel curation and its editor for self-hosted instances ([ba42537](https://github.com/raphdespeed/nexotv/commit/ba4253773416642dde7f28c160ba86a8dd88c295))
+* channel curation and its editor for self-hosted instances ([5f0f0ce](https://github.com/raphdespeed/nexotv/commit/5f0f0ced797d3e2675c82a85c8ab68e9d7646bb8))
+* **curation:** one channel with several qualities ([422a13e](https://github.com/raphdespeed/nexotv/commit/422a13e53d2a270bb7decf7cc5d37b50ff60b0b8))
+* **curation:** one channel with several qualities ([9006ec3](https://github.com/raphdespeed/nexotv/commit/9006ec306cc87cbd6628ca06c3a6296b8a25ee69))
+* **curation:** profile order inside a category and extra guides per channel ([#71](https://github.com/raphdespeed/nexotv/issues/71)) ([753d2e9](https://github.com/raphdespeed/nexotv/commit/753d2e952983864db9c3c666dd9733a792ad1964))
+* Customize, a saved configuration with several lists and your own catalogs ([#75](https://github.com/raphdespeed/nexotv/issues/75)) ([60fde58](https://github.com/raphdespeed/nexotv/commit/60fde58604d878b70268c7e5034fa88bbe20cb2f))
+* square artwork, channel logos in the TV guide, provider group order ([4e0af08](https://github.com/raphdespeed/nexotv/commit/4e0af0843df90db9449d8794f91498a2cf0ec090))
+* square artwork, channel logos in the TV guide, provider group order ([73cb8db](https://github.com/raphdespeed/nexotv/commit/73cb8db5b63b2a31c5161b17867ac5743f08db7b))
+* the curation profile entry limit can be raised with CURATION_MAX_ENTRIES ([#82](https://github.com/raphdespeed/nexotv/issues/82)) ([c4f60ab](https://github.com/raphdespeed/nexotv/commit/c4f60ab95e36d905f5d859b99bf92cab47c8552a))
+
+
+### Bug Fixes
+
+* a Customize install shows the native guide grid when one of its lists has the guide on ([#80](https://github.com/raphdespeed/nexotv/issues/80)) ([6aa4ce4](https://github.com/raphdespeed/nexotv/commit/6aa4ce4a25d82e6b512ee7cfcdcd2e8234d952ed))
+* a rule that only changes a channel's logo keeps the provider order inside its group ([#86](https://github.com/raphdespeed/nexotv/issues/86)) ([7e9a0f6](https://github.com/raphdespeed/nexotv/commit/7e9a0f6c85fd18b6d0ec0f390dfb083e1fbb467c))
+* curated channels send no background, so the player does not stretch the logo ([#76](https://github.com/raphdespeed/nexotv/issues/76)) ([26f5585](https://github.com/raphdespeed/nexotv/commit/26f55852f749b6bb5da999ab460f921e6b1a8d8b))
+* **curation:** keep ungrouped channels, free the curated copy on eviction, version logo URLs ([156521a](https://github.com/raphdespeed/nexotv/commit/156521ae788b26d1095e2e1932af706aafb2062a))
+* **epg:** download the guide again after a restart ([#73](https://github.com/raphdespeed/nexotv/issues/73)) ([bc14611](https://github.com/raphdespeed/nexotv/commit/bc14611a9cefceafa4666a96325615296ccb23e3))
+* Stremio lists the streams and Watch live opens the best quality ([#69](https://github.com/raphdespeed/nexotv/issues/69)) ([a0c25c7](https://github.com/raphdespeed/nexotv/commit/a0c25c734e01af03e60098a13a3b0384e33d703b))
+
 ## [3.6.0](https://github.com/joaosavi/nexotv/compare/v3.5.1...v3.6.0) (2026-12-02)
 
 
